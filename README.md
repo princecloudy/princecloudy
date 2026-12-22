@@ -2,7 +2,7 @@
 <div align="center">
 
   <!-- Typing Text Animation -->
-  <img src="https://raw.githubusercontent.com/princecloudy/princecloudy/main/assets/banner.svg" alt="Typing Banner" width="100%" />
+  <img src="./assets/banner.svg" alt="LCD 1602 Banner" width="100%" />
   
   <!-- Pacman Animation -->
   <picture>

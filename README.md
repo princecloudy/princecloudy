@@ -2,7 +2,7 @@
 <div align="center">
 
   <!-- Typing Text Animation -->
-  <img src="./assets/banner.svg" alt="LCD 1602 Banner" width="100%" />
+  <img src="./assets/banner_lcd.svg" alt="LCD 1602 Banner" width="80%" />
   
   <!-- Pacman Animation -->
   <picture>

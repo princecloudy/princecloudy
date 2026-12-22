@@ -1,0 +1,54 @@
+<svg fill="none" viewBox="0 0 800 100" width="800" height="100" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="50%" stop-color="#161b22" />
+      <stop offset="100%" stop-color="#002b1c" />
+    </linearGradient>
+
+    
+    <clipPath id="clip1">
+      <rect x="200" y="0" height="100" width="0">
+        <animate attributeName="width" values="0;400;400;0;0" keyTimes="0;0.14;0.26;0.33;1" calcMode="spline" keySplines="0.42 0 0.58 1; 0 0 1 1; 0.42 0 0.58 1; 0 0 1 1" dur="12s" repeatCount="indefinite" />
+      </rect>
+    </clipPath>
+
+    <clipPath id="clip2">
+      <rect x="205" y="0" height="100" width="0">
+        <animate attributeName="width" values="0;0;390;390;0;0" keyTimes="0;0.33;0.47;0.59;0.66;1" calcMode="spline" keySplines="0 0 1 1; 0.42 0 0.58 1; 0 0 1 1; 0.42 0 0.58 1; 0 0 1 1" dur="12s" repeatCount="indefinite" />
+      </rect>
+    </clipPath>
+
+    <clipPath id="clip3">
+      <rect x="210" y="0" height="100" width="0">
+        <animate attributeName="width" values="0;0;380;380;0" keyTimes="0;0.66;0.80;0.92;1" calcMode="spline" keySplines="0 0 1 1; 0.42 0 0.58 1; 0 0 1 1; 0.42 0 0.58 1" dur="12s" repeatCount="indefinite" />
+      </rect>
+    </clipPath>
+  </defs>
+
+  <style>
+    .line {
+      font-family: 'JetBrains Mono', 'Courier New', monospace;
+      font-size: 26px;
+      font-weight: 600;
+      fill: #00FF9D;
+    }
+  </style>
+
+  
+  <rect x="2" y="2" width="796" height="96" rx="12" fill="url(#bg-grad)" stroke="#00FF9D" stroke-width="2" stroke-opacity="0.35" />
+
+  
+  <g clip-path="url(#clip1)">
+    <text x="50%" y="58" text-anchor="middle" class="line">Hi, I'm Rayhan Farandy</text>
+  </g>
+
+  <g clip-path="url(#clip2)">
+    <text x="50%" y="58" text-anchor="middle" class="line">Welcome to My Github</text>
+  </g>
+
+  <g clip-path="url(#clip3)">
+    <text x="50%" y="58" text-anchor="middle" class="line">Enjoy! ദി(˃ ᵕ ˂ ദി)</text>
+  </g>
+</svg>

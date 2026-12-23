@@ -15,6 +15,7 @@
 
   <!-- GIF Animation -->
   <img src="https://raw.githubusercontent.com/princecloudy/princecloudy/main/assets/agnes-digital-waive.gif" alt="animasi" width="18%" />
-
+  <img src="https://raw.githubusercontent.com/princecloudy/princecloudy/main/assets/momoi-ninja.gif" alt="animasi" width="18%" />
+  
 </div>
 <!-- ==================== SECTION TECH STACK ==================== -->

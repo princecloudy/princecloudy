@@ -22,7 +22,7 @@
 <div align="center">
   <table>
     <tr>
-      <!-- Kiri: GitHub Streak Stats -->
+      <!-- Left: GitHub Streak Stats -->
       <td align="center" valign="middle" width="50%">
         <img 
           src="https://streak-stats.demolab.com/?user=princecloudy&theme=radical&hide_border=true" 
@@ -30,12 +30,12 @@
           width="100%" 
         />
       </td>
-      <!-- Kanan: Top Languages -->
+      <!-- Right: My Programming Languages -->
       <td align="center" valign="middle" width="50%">
         <img 
-          src="https://github-readme-stats.vercel.app/api/top-langs/?username=princecloudy&layout=compact&theme=tokyonight&custom_title=My%20Programming%20Languages&langs_count=8&hide_border=false" 
+          src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=princecloudy&layout=donut&langs_count=8&theme=dark&custom_title=My%20Programming%20Languages" 
           alt="My Programming Languages" 
-          width="100%" 
+          width="100%"
         />
       </td>
     </tr>
